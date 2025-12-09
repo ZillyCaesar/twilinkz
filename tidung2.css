@@ -1,0 +1,781 @@
+/* =========================================
+   FONT
+========================================= */
+@font-face {
+    font-family: 'OpenSauce-Black';
+    src: url(Font/open-sauce/OpenSauceOne-Black.ttf);
+}
+@font-face {
+    font-family: 'Chanticleer Roman NF';
+    src: url(Font/ChanticleerRomanNf-dKnZ.ttf);
+}
+@font-face {
+    font-family: 'interegular';
+    src: url(Font/Inter-Regular.otf);
+}
+@font-face {
+    font-family: 'intersemibold';
+    src: url(Font/Inter-SemiBold.otf);
+}
+
+/* =========================================
+   BODY — Ocean Light (bright)
+========================================= */
+body {
+    margin: 0;
+    background: linear-gradient(180deg, #e9f4ff 0%, #d9ecff 40%, #cbe2ff 100%);
+    font-family: 'OpenSauce-Black', sans-serif;
+    color: #003a66;
+}
+
+/* =========================================
+   NAVBAR — White Clean Government Style
+========================================= */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #c8ddf7;
+    box-shadow: 0 2px 8px rgba(0, 60, 120, 0.08);
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+    list-style: none;
+}
+.dropdown-content{
+    list-style: none;
+}
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: #005fa3;
+}
+.logo-yellow { color:#007edd; }
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-family: 'interegular';
+}
+
+.nav-links a {
+    color: #003a66;
+    text-decoration: none;
+    font-size: 20px;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: #0088df;
+}
+
+.highlight { color: #0088df; }
+
+/* Dropdown */
+.dropdown { position: relative; }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #ffffff;
+    padding: 10px 0;
+    border-radius: 6px;
+    top: 22px;
+    border: 1px solid #c8ddf7;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+.dropdown-content a {
+    display: block;
+    padding: 8px 20px;
+    color: #004c7f;
+}
+.dropdown-content a:hover {
+    background: #e6f3ff;
+}
+.dropdown:hover .dropdown-content { display: block; }
+
+/* =========================================
+   HEADER — Light Ocean Title
+========================================= */
+.header {
+    text-align: center;
+    padding: 5px 30px;
+}
+
+.header h1 {
+    font-size: 135px;
+    font-weight: bold;
+    color: #005fa3;
+}
+.header-yellow { color: #0088df; }
+
+.header p {
+    font-family: 'Chanticleer Roman NF';
+    max-width: 1200px;
+    margin: auto;
+    font-size: 30px;
+    margin-top: -100px;
+    color: #336b8f;
+}
+
+/* =========================================
+   IMAGE ROW
+========================================= */
+.image-row {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.img-card { text-align: center; position: relative; }
+.img-card img {
+    width: 140px;
+    border-radius: 6px;
+    border: 2px solid #d5e9ff;
+}
+.img-card p { font-size: 12px; color:#005080; }
+
+.tag {
+    position: absolute;
+    top: 5px;
+    left: 5px;
+    background: #0088df;
+    padding: 3px 10px;
+    border-radius: 6px;
+    color: white;
+    font-size: 12px;
+}
+
+/* =========================================
+   AKSES DATA
+========================================= */
+.akses-data { padding: 40px 30px; }
+.akses-data h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+    color: #005fa3;
+}
+
+.white { color:#005fa3; }
+.yellow { color:#0088df; }
+
+/* Step */
+.step {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+.step-number {
+    font-size: 40px;
+    font-weight: bold;
+    color: #0088df;
+}
+.step-content h3 {
+    margin: 0;
+    padding: 8px 15px;
+    display: inline-block;
+    background: #e4f2ff;
+    border-radius: 20px;
+    font-size: 16px;
+    color: #00527a;
+}
+
+/* Instruction Card */
+.card {
+    background: #ffffff;
+    margin-top: 20px;
+    padding: 20px;
+    border-radius: 12px;
+    line-height: 1.6;
+    border: 1px solid #cde4ff;
+    box-shadow: 0 4px 14px rgba(0,80,150,0.05);
+}
+
+/* =========================================
+   TABLE  — NEW SPLIT STYLE
+========================================= */
+
+/* ---- TABEL PERTAMA (primary) ---- */
+.table-primary {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    background: #eafbffcc; /* putih kebiruan transparan */
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    border-radius: 14px;
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px rgba(0,80,150,0.12);
+}
+
+.table-primary th {
+    background: #ffffff;
+    color: #005fa3;
+    padding: 18px;
+    font-size: 22px;
+    border-bottom: 2px solid #d0e8ff;
+}
+
+.table-primary td {
+    padding: 16px;
+    font-size: 20px;
+    color: #003a66;
+    border-bottom: 1px solid #ffffff;
+}
+
+.table-primary tr:nth-child(even) { background: #f3faff; }
+.table-primary tr:nth-child(odd) { background: #e9f5ff; }
+.table-primary tr:hover { background: #d7ecff; }
+
+/* ---- TABEL KEDUA (secondary) ---- */
+.table-secondary {
+    border-collapse: collapse;
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+
+    background: #d8ecff; /* biru muda khas pemerintah */
+    color: #003a66;
+
+    border: 2px solid #d8ecff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table-secondary th,
+.table-secondary td {
+    padding: 16px 20px;
+    text-align: center;
+    border: 1px solid #ffffff;
+}
+
+.table-secondary th {
+    background: #ffffff;
+    font-size: 22px;
+}
+
+.table-secondary tr:nth-child(even) { background: #f6faff; }
+.table-secondary tr:nth-child(odd) { background: #edf6ff; }
+.table-secondary tr:hover { background: #d8ecff !important; }
+
+.card-parameter {
+    background: rgba(255,255,255,0.72);
+    border-radius: 28px;
+    padding: 25px;
+
+    width: 400px;          /* FIXED WIDTH  */
+    height: 450px;         /* FIXED HEIGHT */
+    min-width: 280px;
+    min-height: 220px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;  /* Teks tidak mengembang */
+
+    border: 1px solid #d7eaff;
+    box-shadow: 0 6px 18px rgba(0,80,150,0.1);
+    transition: 0.25s ease;
+
+    text-align: center;
+}
+
+.card-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;               /* Gap konsisten */
+}
+
+/* Icon agar tidak memaksa kartu melebar */
+.card-parameter .icon {
+    width: 60px;
+    
+}
+.card-parameter .icon1 {
+    width: 45px;
+    transform: none;
+}
+
+/* Value di dalam kartu tetap responsif */
+.value-wrapper {
+    display: flex;
+    align-items: flex-start;
+    margin-top: 140px;
+}
+
+.card-parameter .value {
+    font-size: 55px;      /* Diperkecil agar muat */
+    line-height: 1;
+    font-family: 'intersemibold';
+    color: #0088df;
+    margin-top: 100px;
+    transform: translateY(-78px);
+}
+
+.card-parameter .value1 {
+    font-size: 48px;
+    line-height: 1;
+    color:#0088df;
+    font-family: 'intersemibold';
+    position: relative;
+    top: 0;
+    left: 0;
+    margin-top: 100px;
+    transform: translateY(-78px);
+}
+
+.card-parameter .unit {
+    font-size: 13px;
+    margin-left: 3px;
+    opacity: 0.8;
+    position: relative;
+    top: 18px;
+    font-family: 'interegular';
+    color:#004b75;
+    margin-top: -70px;
+}
+
+.card-parameter .label,
+.card-parameter .label1 {
+    font-size: 19px;
+    color:#004c75;
+    font-family: 'interegular';
+    margin-bottom: 5px;
+}
+
+.card-content { display: flex; align-items: center; gap: 25px; }
+
+.card-parameter .icon { width: 95px; }
+.card-parameter .icon1 {
+    width: 68px;
+    transform: translateX(-18px) translateY(-20px);
+}
+
+.value-wrapper { display: flex; align-items: flex-start; }
+
+.card-parameter .value {
+    font-size: 110px;
+    line-height: 1;
+    color: #0088df;
+    font-family: 'intersemibold';
+    margin-top: 100px;
+}
+
+.card-parameter .value1 {
+    font-size: 93px;
+    line-height: 1;
+    color:#0088df;
+    font-family: 'intersemibold';
+    position: relative;
+    top: -30px;
+    left: 12px;
+    margin-top: 100px;
+}
+
+.card-parameter .unit {
+    font-size: 17px;
+    opacity: 0.8;
+    margin-left: 3px;
+    position: relative;
+    top: 49px;
+    color:#004b75;
+    font-family: 'interegular';
+}
+
+/* =========================================
+   CONTAINER
+========================================= */
+.container {
+    max-width: 1300px;
+    margin: auto;
+    padding: 0 40px;
+}
+
+@media(max-width: 720px) {
+    .container { padding: 0 20px; }
+}
+
+/* =========================================
+   WEATHER TABLE
+========================================= */
+.weather-table {
+    width:100%;
+    margin:auto;
+    border-collapse:collapse;
+    text-align:center;
+    margin-bottom:50px;
+}
+.weather-table td {
+    padding:20px;
+    border:none;
+    background: transparent !important;
+}
+
+.hard-center {
+    display: grid !important;
+    place-items: center !important;
+    width: 100% !important;
+    text-align: center;
+}
+
+.hard-center > * {
+    justify-self: center !important;
+    align-self: center !important;
+}
+/* GRID 2 KOLOM FIX */
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 50px;
+    width: 95%;
+    margin: 60px auto;
+}
+
+/* BOX GRAFIK LEBIH BESAR */
+.chart-box {
+    background: rgba(255,255,255,0.65);
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 8px 18px rgba(0,0,0,0.1);
+    height: 420px; /* Ukuran lebih besar */
+}
+
+/* Biar canvas mengisi penuh chart-box */
+.chart-box canvas {
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* RESPONSIVE MODE */
+@media(max-width: 900px) {
+    .chart-grid {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .chart-box {
+        height: 380px;
+    }
+}
+
+/* ==== FOOTER NEW ==== */
+.footer-new {
+    background: #003d6a;
+    padding: 70px 0;
+    margin-top: 60px;
+    width: 100%;
+    color: white;
+    text-align: center;
+}
+
+.footer-center {
+    max-width: 900px;
+    margin: auto;
+}
+
+/* SOSMED */
+.footer-social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+.footer-social-icons a {
+    font-size: 32px;
+    color: #cfe7ff;
+    opacity: 0.9;
+    transition: .25s;
+}
+
+.footer-social-icons a:hover {
+    transform: scale(1.25);
+    opacity: 1;
+    color: #43a8ff;
+}
+
+/* LOGO + TITLE */
+.footer-logo-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 10px;
+}
+
+.footer-main-logo {
+    width: 75px;
+    opacity: 0.9;
+}
+
+.footer-title {
+    font-family: 'OpenSauce-Black';
+    font-size: 38px;
+    margin: 0;
+    color: white;
+}
+.footer-title span { color: #43a8ff; }
+
+/* SLOGAN */
+.footer-slogan {
+    font-size: 18px;
+    color: #cfe7ff;
+    margin: 10px 0 25px;
+}
+
+/* CONTACT */
+.footer-contact {
+    font-size: 16px;
+    color: #cfe7ff;
+    opacity: 0.8;
+}
+
+/* RESPONSIVE */
+@media(max-width:700px){
+    .footer-social-icons {
+        gap: 20px;
+    }
+    .footer-title {
+        font-size: 32px;
+    }
+    .footer-main-logo {
+        width: 60px;
+    }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE FIX
+========================================= */
+@media(max-width: 768px) {
+
+    /* NAVBAR STACK */
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+        padding: 15px 20px;
+        text-align: center;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    /* HEADER */
+    .header h1 {
+        font-size: 45px;
+    }
+
+    /* TABLE PARAMETER MENJADI 1 KOLOM */
+    .weather-table td {
+        display: block;
+        width: 100%;
+        padding: 5px 0;
+    }
+
+    /* CARD PARAMETER */
+    .card-parameter {
+        width: 100%;
+        height: auto;
+        padding: 20px;
+    }
+
+    .card-parameter .icon {
+        width: 45px;
+    }
+
+    .card-parameter .icon1 {
+        width: 40px;
+    }
+
+    .card-parameter .value {
+        font-size: 55px;
+        transform: none;
+        margin-top: 20px;
+    }
+
+    .card-parameter .value1 {
+        font-size: 45px;
+        transform: none;
+        margin-top: 20px;
+    }
+
+    .card-parameter .unit {
+        font-size: 14px;
+        top: 5px;
+        margin-top: 0;
+    }
+
+    .chart-grid {
+        grid-template-columns: 1fr !important;
+        gap: 25px;
+        width: 100%;
+    }
+
+    .chart-box {
+        height: 300px;
+        padding: 15px;
+    }
+
+    .table-secondary {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap;
+    }
+}
+
+@media(max-width: 480px) {
+    .header h1 {
+        font-size: 32px;
+    }
+
+    .navbar .logo {
+        font-size: 22px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .card-parameter {
+        padding: 15px;
+    }
+
+    .card-parameter .value {
+        font-size: 45px;
+    }
+
+    .card-parameter .value1 {
+        font-size: 40px;
+    }
+}
+
+/* ===========================
+   DOWNLOAD PILL BUTTON (NEW)
+=========================== */
+.download-wrapper {
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 0px;
+}
+
+.download-pill {
+    background: rgba(255, 255, 255, 0.32);        /* glassy white */
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    border: 2px solid rgba(0, 90, 150, 0.20);     /* soft blue border */
+    border-radius: 40px;
+
+    padding: 16px 40px;
+    font-size: 26px;
+    color: #005fa3;                               /* ocean dark blue */
+    font-family: 'intersemibold';
+    cursor: pointer;
+
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+
+    transition: 0.25s ease;
+    box-shadow: 0 6px 20px rgba(0, 80, 150, 0.12);
+}
+
+.download-pill:hover {
+    background: rgba(255, 255, 255, 0.45);
+    border-color: #0088df;
+    transform: translateY(-2px);
+}
+
+.download-pill-icon {
+    stroke: #005fa3;             /* biru ocean */
+    transition: 0.25s ease;
+}
+
+.download-pill:hover .download-pill-icon {
+    stroke: #0088df;             /* highlight biru muda */
+}
+
+/* =========================================
+   SPONSOR & PARTNER SECTION
+========================================= */
+
+.sponsor-wrapper {
+    width: 92%;
+    max-width: 1250px;
+    margin: 0 auto;
+    margin-top: -20px;
+    position: relative;
+    z-index: 10;
+}
+
+.sponsor-card {
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    padding: 32px;
+    border-radius: 22px;
+
+    border: 1px solid #d4e8ff;
+    box-shadow: 0 8px 20px rgba(0, 70, 150, 0.15);
+
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.sponsor-card h3 {
+    font-family: 'intersemibold';
+    font-size: 36px;
+    color: #005fa3;
+    margin-bottom: 30px;
+}
+
+/* GRID RESPONSIVE */
+.sponsor-logos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 35px;
+    justify-items: center;
+}
+
+/* CARD LOGO */
+.sponsor-item {
+    width: 100%;
+    max-width: 340px;
+    height: 230px;
+
+    background: rgba(255, 255, 255, 0.55);
+    backdrop-filter: blur(6px);
+    border-radius: 18px;
+    border: 1px solid #d7eaff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+    transition: 0.25s ease;
+}
+
+.sponsor-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 60, 120, 0.15);
+}
+
+.sponsor-item img {
+    max-width: 80%;
+    max-height: 75%;
+    object-fit: contain;
+    filter: drop-shadow(0 2px 4px rgba(0,0,0,0.08));
+}

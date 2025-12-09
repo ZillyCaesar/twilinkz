@@ -1,0 +1,324 @@
+/* =========================================
+   FONTS
+========================================= */
+@font-face { font-family: 'OpenSauce-Black'; src: url(Font/open-sauce/OpenSauceOne-Black.ttf); }
+@font-face { font-family: 'interegular'; src: url(Font/Inter-Regular.otf); }
+@font-face { font-family: 'intersemibold'; src: url(Font/Inter-SemiBold.otf); }
+
+/* =========================================
+   GLOBAL
+========================================= */
+body {
+    margin: 0;
+    background: #f6f9fc;
+    color: #0b314d;
+    font-family: 'interegular';
+    max-width: 100%;
+}
+
+* { box-sizing: border-box; 
+}
+
+.container {
+    max-width: 100%;
+    margin: auto;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+
+    background: #ffffff;
+    border-bottom: 1px solid #c8ddf7;
+    box-shadow: 0 2px 8px rgba(0, 60, 120, 0.08);
+
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+.dropdown-content{
+    list-style: none;
+}
+
+.logo {
+    font-family: 'OpenSauce-Black';
+    font-size: 30px;
+    font-weight: bold;
+    color: #005fa3;
+}
+.logo-yellow { color:#007edd; }
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    font-family: 'interegular';
+}
+
+.nav-links a {
+    color: #003a66;
+    text-decoration: none;
+    font-size: 20px;
+    transition: .2s;
+}
+
+.nav-links a:hover {
+    color: #0088df;
+}
+
+.highlight { color: #0088df; }
+
+/* Dropdown */
+.dropdown { position: relative; }
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background: #ffffff;
+    padding: 10px 0;
+    border-radius: 6px;
+    top: 22px;
+    border: 1px solid #c8ddf7;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+}
+.dropdown-content a {
+    display: block;
+    padding: 8px 20px;
+    color: #004c7f;
+}
+.dropdown-content a:hover {
+    background: #e6f3ff;
+}
+.dropdown:hover .dropdown-content { display: block; }
+
+
+/* =========================================
+   HEADER TIMELINE
+========================================= */
+.section-timeline-heading {
+    text-align: center;
+    padding-top: 40px;
+}
+
+h2 {
+    font-size: 90px;
+    margin: 0;
+    font-family:'OpenSauce-Black';
+    color:#003d6a;
+}
+.header-twilink { color:#007edd; }
+
+.paragraph-large {
+    font-size: 22px;
+    max-width: 900px;
+    margin: auto;
+    margin-top: 20px;
+    color:#425a73;
+
+    padding: 18px 24px;
+    /* border-radius: 12px;
+    border:2px solid rgba(0, 80, 140, 0.12);
+    background: rgba(255,255,255,0.4);
+    backdrop-filter: blur(3px); */
+}
+
+/* =========================================
+   TIMELINE MAIN SECTION
+========================================= */
+.section-timeline {
+    margin-top: 80px;
+    padding-bottom: 120px;
+    position: relative;
+}
+
+/* Timeline container */
+.timeline_component {
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    max-width:1120px;
+    margin:auto;
+    position:relative;
+}
+
+/* Vertical Line */
+.timeline_progress {
+    background:#d3e7ff;
+    width:3px;
+    height:100%;
+    position:absolute;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+/* Active progress line */
+.timeline_progress-bar {
+    background:#007edd;
+    width:3px;
+    height:0;
+    position:absolute;
+    top:0;
+    left:50%;
+    transform:translateX(-50%);
+    transition:height 0.26s ease-out;
+    box-shadow:0 0 10px rgba(0,115,220,0.6);
+}
+
+/* =========================================
+   TIMELINE ITEMS
+========================================= */
+.timeline_item {
+    display: grid;
+    grid-template-columns: 1fr 120px 1fr;
+    padding: 80px 0;
+    width: 100%;
+}
+
+/* Left date */
+.timeline_left {
+    text-align:right;
+    padding-right:25px;
+}
+.timeline_date-text {
+    font-size: 48px;
+    color:#007edd;
+    font-family:'intersemibold';
+    position: sticky;
+    top: 40vh;
+}
+
+/* Circle */
+.timeline_centre {
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+.timeline_circle {
+    width:16px;
+    height:16px;
+    background:#ffffff;
+    border:3px solid #007edd;
+    border-radius:50%;
+    position:sticky;
+    top:40vh;
+
+    box-shadow:0 0 0 8px #f6f9fc;
+    transition:.25s;
+}
+
+/* Glow when active */
+.timeline_circle.glow {
+    background:#007edd;
+    box-shadow:0 0 15px #40aaff;
+}
+
+/* Right text and image */
+.timeline_right {
+    padding-left:25px;
+}
+
+.timeline_text {
+    font-size:22px;
+    line-height:1.55;
+    color:#2d3e50;
+    font-family:'interegular';
+}
+
+.timeline_image-wrapper img {
+    width:100%;
+    border-radius:14px;
+    box-shadow:0 12px 26px rgba(0,110,170,0.18);
+}
+
+/* Fade effect */
+.overlay-fade-top {
+    height:80px;
+    width:100%;
+    position:absolute;
+    top:0;
+    background:linear-gradient(#f6f9fc, transparent);
+}
+.overlay-fade-bottom {
+    height:80px;
+    width:100%;
+    position:absolute;
+    bottom:-40px;
+    background:linear-gradient(to top, #f6f9fc, transparent);
+}
+
+/* =========================================
+   FOOTER
+========================================= */
+.footer {
+    background: #ffffff;
+    padding: 60px 90px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+
+    border-top: 1px solid #d3e7ff;
+    box-shadow: 0 -3px 10px rgba(0,70,120,0.05);
+}
+
+.footer-logo {
+    font-size:70px;
+    color:#003d6a;
+    margin:0;
+}
+.footer-logo span { color:#007edd; }
+
+.tagline {
+    font-size:24px;
+    margin-top:-10px;
+    color:#005b8f;
+}
+
+.footer-sosmed a {
+    display:flex;
+    align-items:center;
+    gap:12px;
+    font-size:20px;
+    color:#003d6a;
+    text-decoration:none;
+    margin-top:12px;
+}
+
+.ig { width:38px; }
+.wangsag { width:36px; }
+
+.footer-right { text-align:right; }
+.thanks {
+    font-size:32px;
+    font-weight:bold;
+    color:#005b8f;
+}
+
+/* =========================================
+   RESPONSIVE
+========================================= */
+@media(max-width:900px) {
+    h2 { font-size:60px; }
+
+    .timeline_item {
+        grid-template-columns:40px 1fr;
+    }
+
+    .timeline_left {
+        text-align:left;
+        padding:0;
+    }
+    .timeline_right {
+        padding-left:0;
+        margin-top:20px;
+    }
+
+    .timeline_progress,
+    .timeline_progress-bar {
+        left:20px;
+        transform:none;
+    }
+}
+    
